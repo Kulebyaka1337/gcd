@@ -40,7 +40,7 @@
 
 ```bash
 git clone https://github.com/Kulebyaka1337/gcd.git
-cd guess-number
+cd gcd
 ```
 и установить зависимости:
 
