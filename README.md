@@ -36,12 +36,13 @@
 
 ## Установка
 
-Клонировать репозиторий и установить зависимости:
+Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/Kulebyaka1337/guess-number.git
+git clone https://github.com/Kulebyaka1337/gcd.git
 cd guess-number
 ```
+и установить зависимости:
 
 ```bash
 composer install
