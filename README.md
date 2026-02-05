@@ -39,6 +39,11 @@
 Клонировать репозиторий и установить зависимости:
 
 ```bash
+git clone https://github.com/Kulebyaka1337/guess-number.git
+cd guess-number
+```
+
+```bash
 composer install
 ```
 
